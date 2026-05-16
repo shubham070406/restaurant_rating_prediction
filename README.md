@@ -1,14 +1,14 @@
-\# Restaurant Rating Prediction
+\ Restaurant Rating Prediction
 
 
 
-\## Objective
+\# Objective
 
 Predict restaurant ratings using machine learning models.
 
 
 
-\## Technologies Used
+\# Technologies Used
 
 \- Python
 
@@ -24,7 +24,7 @@ Predict restaurant ratings using machine learning models.
 
 
 
-\## Algorithms Used
+\# Algorithms Used
 
 \- Linear Regression
 
@@ -34,7 +34,7 @@ Predict restaurant ratings using machine learning models.
 
 
 
-\## Features
+\# Features
 
 \- Data preprocessing
 
@@ -50,13 +50,13 @@ Predict restaurant ratings using machine learning models.
 
 
 
-\## Results
+\# Results
 
 Random Forest Regressor achieved the best performance.
 
 
 
-\## Author
+\# Author
 
 Shubham Pradhan
 
